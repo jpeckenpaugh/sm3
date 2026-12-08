@@ -1,0 +1,29 @@
+[project]
+name = "genesis-sm"
+version = "0.0.1.dev4"
+description = "DB-driven state machine engine for agentic sprint orchestration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "The Trimurti — Saraswati, Matsya, Kurma" }]
+dependencies = []
+
+[project.scripts]
+sm = "genesis_sm.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["genesis_sm", "genesis_sm.*"]
+
+[tool.setuptools.package-data]
+genesis_sm = ["schema.sql", "config.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
