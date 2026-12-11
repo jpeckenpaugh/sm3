@@ -1,6 +1,6 @@
 ---
 layout: default
-title: sm3
+title: ""
 permalink: /
 ---
 {% include_relative docs/experiment-notes.md %}
