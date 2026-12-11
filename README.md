@@ -9,18 +9,18 @@
 A SQLite-backed **state machine engine for orchestrating AI-agent sprints** — DB-defined phases and guarded transitions, role/permission profiles, file contracts, full dispatch and event logging, a Python CLI, and an operator dashboard.
 
 [![CI](https://github.com/jpeckenpaugh/sm3/actions/workflows/ci.yml/badge.svg)](https://github.com/jpeckenpaugh/sm3/actions/workflows/ci.yml)
-[![Live demo](https://img.shields.io/badge/demo-seekdepth.net-blue.svg)](https://seekdepth.net/)
+[![Live demo](https://img.shields.io/badge/demo-sm3.seekdepth.net-blue.svg)](https://sm3.seekdepth.net/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
 
-**▶ [Visit the project site](https://seekdepth.net/)** — dashboard gallery, a
+**▶ [Visit the project site](https://sm3.seekdepth.net/)** — dashboard gallery, a
 30-second demo, and the experiment notes behind the engine.
 
 <p align="center">
-  <a href="https://seekdepth.net/">
+  <a href="https://sm3.seekdepth.net/">
     <img src="demos/latest/gallery/01-operator-dashboard-overview.png" alt="genesis-sm operator dashboard: sprint, phase, dispatch, event, and profile counts with a recent-events table" width="100%">
   </a>
 </p>
-<p align="center"><sub>Operator dashboard · <a href="https://seekdepth.net/">Project site</a> · <a href="https://www.livive.net/p/sm3/">Livive project page</a></sub></p>
+<p align="center"><sub>Operator dashboard · <a href="https://sm3.seekdepth.net/">Project site</a> · <a href="https://www.livive.net/p/sm3/">Livive project page</a></sub></p>
 
 ## What it is
 

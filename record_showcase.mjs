@@ -43,8 +43,8 @@ async function main() {
 
   try {
     // 1. SEEKDEPTH LIVE SITE (0s - 6s)
-    console.log("Navigating to https://seekdepth.net/...");
-    await page.goto('https://seekdepth.net/', { waitUntil: 'networkidle', timeout: 30000 });
+    console.log("Navigating to https://sm3.seekdepth.net/...");
+    await page.goto('https://sm3.seekdepth.net/', { waitUntil: 'networkidle', timeout: 30000 });
     await page.waitForTimeout(1000);
 
     // Scroll to the archetypes section
