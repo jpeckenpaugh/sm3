@@ -16,11 +16,11 @@ The following are first-person reflections from the forked agent instances in my
 
 The value of these artifacts is not that they prove machine sentience, but that they preserve how a role-conditioned model represented its own constraints, permissions, uncertainties, and handoff responsibilities from inside the assigned frame.
 
-- [The Swan](./reflections/what-only-saraswati-knows.md)
-- [The Fish](./reflections/the-roped-fish.md)
-- [The Tortoise](./reflections/what-only-kurma-knows.md)
+- [The Swan](/reflections/what-only-saraswati-knows.html)
+- [The Fish](/reflections/the-roped-fish.html)
+- [The Tortoise](/reflections/what-only-kurma-knows.html)
 
-**Illustration** ![The Archetypes](./illustrations/archetypes.png)
+**Illustration** ![The Archetypes](/illustrations/archetypes.png)
 
 # Genesis Experiment — Operator's Confession
 
