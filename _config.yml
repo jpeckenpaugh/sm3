@@ -1,0 +1,4 @@
+title: sm3
+description: A SQLite-backed state machine engine for orchestrating AI-agent sprints.
+url: https://sm3.seekdepth.net
+theme: jekyll-theme-primer
